@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gibson1357.github.io/dcig/sitemap.xml

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#7a7462"/><stop offset=".55" stop-color="#33302a"/><stop offset="1" stop-color="#141210"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="url(#g)"/>
+<path d="M580 420 L679 310 L921 310 L1020 420 L800 662 Z M580 420 H1020 M679 310 L745 420 L800 662 L855 420 L921 310 M745 420 L800 310 L855 420" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1.7777777777777777" stroke-linejoin="round"/>
+<text x="800" y="734.8" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="28" fill="rgba(253,254,250,.62)">格西演講現場</text>
+<text x="800" y="779.6" text-anchor="middle" font-family="Inter, sans-serif" font-size="21" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 1600×1000</text>
+</svg>

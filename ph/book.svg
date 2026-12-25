@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#f3f1ea"/><stop offset=".55" stop-color="#e9e8e1"/><stop offset="1" stop-color="#d8d6cc"/></radialGradient></defs>
+<rect width="1000" height="1400" fill="url(#g)"/>
+<path d="M280 588 L379 478 L621 478 L720 588 L500 830 Z M280 588 H720 M379 478 L445 588 L500 830 L555 588 L621 478 M445 588 L500 478 L555 588" fill="none" stroke="rgba(18,16,14,.22)" stroke-width="1.1111111111111112" stroke-linejoin="round"/>
+<text x="500" y="902.8" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="28" fill="rgba(18,16,14,.62)">書封：當和尚遇到鑽石</text>
+<text x="500" y="947.6" text-anchor="middle" font-family="Inter, sans-serif" font-size="21" letter-spacing="2" fill="rgba(18,16,14,.4)">PLACEHOLDER · 1000×1400</text>
+</svg>

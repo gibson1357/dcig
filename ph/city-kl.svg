@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1600" viewBox="0 0 1000 1600">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#a3967a"/><stop offset=".55" stop-color="#4e4636"/><stop offset="1" stop-color="#211d17"/></radialGradient></defs>
+<rect width="1000" height="1600" fill="url(#g)"/>
+<path d="M280 672 L379 562 L621 562 L720 672 L500 914 Z M280 672 H720 M379 562 L445 672 L500 914 L555 672 L621 562 M445 672 L500 562 L555 672" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1.1111111111111112" stroke-linejoin="round"/>
+<text x="500" y="986.8" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="28" fill="rgba(253,254,250,.62)">吉隆坡課堂</text>
+<text x="500" y="1031.6" text-anchor="middle" font-family="Inter, sans-serif" font-size="21" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 1000×1600</text>
+</svg>

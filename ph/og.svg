@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#b9a77f"/><stop offset=".55" stop-color="#5d5640"/><stop offset="1" stop-color="#24221c"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<path d="M461.4 264.59999999999997 L523.77 195.29999999999995 L676.23 195.29999999999995 L738.6 264.59999999999997 L600 417.05999999999995 Z M461.4 264.59999999999997 H738.6 M523.77 195.29999999999995 L565.35 264.59999999999997 L600 417.05999999999995 L634.65 264.59999999999997 L676.23 195.29999999999995 M565.35 264.59999999999997 L600 195.29999999999995 L634.65 264.59999999999997" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1.3333333333333333" stroke-linejoin="round"/>
+<text x="600" y="463.85999999999996" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="18" fill="rgba(253,254,250,.62)">DCIG 台灣</text>
+<text x="600" y="492.65999999999997" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 1200×630</text>
+</svg>

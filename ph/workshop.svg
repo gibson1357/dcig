@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#8d9a76"/><stop offset=".55" stop-color="#45503a"/><stop offset="1" stop-color="#1e231a"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/>
+<path d="M536 504 L654.8 372 L945.2 372 L1064 504 L800 794.4000000000001 Z M536 504 H1064 M654.8 372 L734 504 L800 794.4000000000001 L866 504 L945.2 372 M734 504 L800 372 L866 504" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1.7777777777777777" stroke-linejoin="round"/>
+<text x="800" y="882.8000000000001" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="34" fill="rgba(253,254,250,.62)">兩天工作坊現場</text>
+<text x="800" y="937.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 1600×1200</text>
+</svg>

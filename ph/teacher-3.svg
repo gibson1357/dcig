@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#a3967a"/><stop offset=".55" stop-color="#4e4636"/><stop offset="1" stop-color="#211d17"/></radialGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<path d="M224 420 L303.2 332 L496.8 332 L576 420 L400 613.6 Z M224 420 H576 M303.2 332 L356 420 L400 613.6 L444 420 L496.8 332 M356 420 L400 332 L444 420" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1" stroke-linejoin="round"/>
+<text x="400" y="670.8000000000001" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="22" fill="rgba(253,254,250,.62)">講師照</text>
+<text x="400" y="706" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 800×1000</text>
+</svg>

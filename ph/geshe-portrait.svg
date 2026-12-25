@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs><radialGradient id="g" cx="55%" cy="38%" r="75%"><stop offset="0" stop-color="#b9a77f"/><stop offset=".55" stop-color="#5d5640"/><stop offset="1" stop-color="#24221c"/></radialGradient></defs>
+<rect width="1200" height="1500" fill="url(#g)"/>
+<path d="M336 630 L454.79999999999995 498 L745.2 498 L864 630 L600 920.4000000000001 Z M336 630 H864 M454.79999999999995 498 L534 630 L600 920.4000000000001 L666 630 L745.2 498 M534 630 L600 498 L666 630" fill="none" stroke="rgba(253,254,250,.22)" stroke-width="1.3333333333333333" stroke-linejoin="round"/>
+<text x="600" y="1008.8000000000001" text-anchor="middle" font-family="Inter, 'Noto Sans TC', sans-serif" font-size="34" fill="rgba(253,254,250,.62)">格西人像，窗光、自然環境</text>
+<text x="600" y="1063.2" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" letter-spacing="2" fill="rgba(253,254,250,.4)">PLACEHOLDER · 1200×1500</text>
+</svg>
